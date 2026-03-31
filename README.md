@@ -1,16 +1,32 @@
-## Hi there 👋
+# João Vitor Sucolotti
+**Technical IT Student | Infrastructure & DevSecOps Enthusiast**
 
-<!--
-**JV-SucolottiDB/JV-SucolottiDB** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 👤 Professional Profile
+Technical IT student at **Univates**, transitioning from a background in hospitality to Infrastructure and Security. Currently focused on mastering Linux Administration and Networking fundamentals to support scalable and secure environments.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Technical Skills
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | Python (Automation), Java, SQL |
+| **Infrastructure** | Linux (Bash Scripting), Cisco Packet Tracer |
+| **Tools** | Git, GitHub, VS Code |
+
+### 🎓 Education & Certifications
+* **Technical Degree in IT** – Univates (*In Progress*)
+* **NDG Linux Essentials** – Cisco Networking Academy (*In Progress / Target: LPI Certificate*)
+* **Introduction to Networks** – Cisco Networking Academy (2025)
+
+### 🚀 Technical Projects
+* **Linux Journey**: Documentation and scripts repository for Linux server administration and automation.
+
+---
+
+### 🌐 Language & Location
+- **Portuguese:** Native
+- **English:** Intermediate (Technical reading/writing focused)
+- **Location:** Rio Grande do Sul, Brazil 
+
+---
+📫 **Connect with me:** [Linkedin](https://www.linkedin.com/in/joao-vitor-sucolotti-de-bortoli-806167330/)
