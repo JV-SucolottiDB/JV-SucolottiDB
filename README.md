@@ -4,7 +4,7 @@
 ---
 
 ### 👤 Professional Profile
-Technical IT student at Univates, transitioning from a background in Procurement and Analytical Processes to Infrastructure and Security. Currently focused on mastering Linux Administration and Networking fundamentals to support scalable and secure environments.
+Technical IT student at Univates, transitioning from a solid background in Purchasing and Analytical Processes to Infrastructure and Security. Currently focused on mastering Linux Administration and Networking fundamentals to support scalable and secure environments.
 
 ### 🛠️ Technical Skills
 | Category | Technologies |
